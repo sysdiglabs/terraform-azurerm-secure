@@ -52,6 +52,7 @@ resource "azuread_service_principal" "sysdig_vm_workload_scanning_sp" {
 
 locals {
   vm_workload_scanning_permissions = [
+    "Microsoft.Web/sites/read",
     "Microsoft.Web/sites/config/list/Action",
     "microsoft.web/sites/config/appsettings/read",
     "Microsoft.Web/sites/publish/Action"
